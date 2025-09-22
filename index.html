@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Libertinus+Serif+Display&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nata+Sans:wght@100..900&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+            <h1>BMI CALCULATOR</h1>
+            <div class="content">
+                <div class="input">
+                    <label for="height">Height(cm)</label>
+                    <input type="number" id="height">
+                </div>
+
+                <div class="input">
+                    <label for="weight">Weight(kg)</label>
+                    <input type="number" id="weight">
+                </div>
+
+                <!-- Buttons -->
+                <div class="buttons">
+                    <button id="Calculate">Calculate</button>
+                    <button id="Reset">Reset</button>
+                </div>
+            </div>
+            <div class="result">
+                <p>Your BMI Is</p>
+                <div id="result">00.00</div>
+                <p class="comment">Comment: You are <span id="comment">—</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
